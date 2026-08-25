@@ -1,0 +1,164 @@
+[
+  {
+    "id": 1,
+    "title": "JACK & JONES",
+    "description": "Men Regular Fit Shirt",
+    "price": "2999",
+    "discount": "40",
+    "category": "Cloths",
+    "image": "https://assets-jiocdn.ajio.com/medias/sys_master/root1/20260529/KvTc/6a195a4dfcb5bb61d2f3044e/-473Wx593H-469822276-blue-MODEL.jpg"
+  },
+  {
+    "id": 3,
+    "title": "iPhone 17 Pro",
+    "description": "Your new iPhone 17 Pro.\nJust the way you want it.",
+    "price": "134900.00",
+    "discount": "5",
+    "category": "Mobile",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHi6e4dzMCPfnSb7giFvIXiFSQhFIYgrnVukH1HKNk5Q&s"
+  },
+  {
+    "id": 4,
+    "title": " NEW BALANCE",
+    "description": "RC42 Low-Top Lace-Up Shoes",
+    "price": "10999",
+    "discount": "32",
+    "category": "Shoes",
+    "image": "https://assets-jiocdn.ajio.com/medias/sys_master/root1/20251018/fLSc/68f2dc0fd3b48604f838118a/-473Wx593H-469654093-white-MODEL.jpg"
+  },
+  {
+    "id": 5,
+    "title": "MOKOBARA",
+    "description": "Men Geometric Multi-Purpose Pouch",
+    "price": "5999",
+    "discount": "37",
+    "category": "Bags",
+    "image": "https://assets-jiocdn.ajio.com/medias/sys_master/root1/20250829/jX15/68b193e93d468c61aba572e1/-473Wx593H-702172792-black-MODEL.jpg"
+  },
+  {
+    "id": 6,
+    "title": "RAY-BAN",
+    "description": "Unisex UV-Protected Square Sunglasses-0RB2140\n",
+    "price": "12799",
+    "discount": "15",
+    "category": "Sunglasses",
+    "image": "https://assets-jiocdn.ajio.com/medias/sys_master/root1/20250922/9mGD/68d14b213d468c61ab157152/-473Wx593H-469768697-brown-MODEL.jpg"
+  },
+  {
+    "id": 7,
+    "title": "LEE COOPER",
+    "description": "Men Colourblock Lace-Up Sneakers",
+    "price": "6199",
+    "discount": "60",
+    "category": "Shoes",
+    "image": "https://assets-jiocdn.ajio.com/medias/sys_master/root1/20260728/u4vC/6a68c079a0359b385aba66d1/-473Wx593H-450176998-navy-MODEL.jpg"
+  },
+  {
+    "id": 8,
+    "title": "Diesel Jeans",
+    "description": "Relaxed Jeans Low Waist 2001 D-Macro",
+    "price": "40000",
+    "discount": "10",
+    "category": "Cloths",
+    "image": "https://cdn.fynd.com/v2/falling-surf-7c8bb8/fyprod/wrkr/products/pictures/item/free/resize-w:700/000000410598841008/ma5oWsLPfYs-000000410598841008_1.jpg?dpr=1"
+  },
+  {
+    "id": 9,
+    "title": "LOUIS PHILIPPE ",
+    "description": "LOUIS PHILIPPE Men Slim Fit Solid Casual Shirt",
+    "price": "3199",
+    "discount": "31",
+    "category": "Cloths",
+    "image": "https://rukminim2.flixcart.com/image/1280/1280/xif0q/shirt/i/b/i/-original-imahmp3djkpg8u8h.jpeg?q=90"
+  },
+  {
+    "id": 10,
+    "title": "Dolce & Gabbana",
+    "description": "Dolce & Gabbana The One Deodorant For Men - 150 ML",
+    "price": "2700",
+    "discount": "26",
+    "category": "Perfumes",
+    "image": "https://cdn2.clevup.in/510681/Untitled-2-1783598375532.jpeg?width=1200&format=webp"
+  },
+  {
+    "id": 11,
+    "title": "Rado watch",
+    "description": "Captain Cook High-Tech \nCeramic Chronograph",
+    "price": "696100",
+    "discount": "5",
+    "category": "Watches",
+    "image": "https://cdn1.ethoswatches.com/media/catalog/product/cache/6e5de5bc3d185d8179cdc7258143f41a/r/a/rado-captain-cook-r32195202-large.jpg"
+  },
+  {
+    "id": 12,
+    "title": "CHARLES TYRWHITT",
+    "description": "Men Slim Fit Single-Breasted Blazer",
+    "price": "20999",
+    "discount": "25",
+    "category": "Cloths",
+    "image": "https://assets-jiocdn.ajio.com/medias/sys_master/root/20240326/Ap5s/6602df5016fd2c6e6a820d39/-473Wx593H-410477406-dny-MODEL.jpg"
+  },
+  {
+    "id": 13,
+    "title": "TOMMY HILFIGER",
+    "description": "Unisex Duke Navy Hard Polycarbonate Trolley Bag",
+    "price": "12999",
+    "discount": "35",
+    "category": "Bags",
+    "image": "https://assets-jiocdn.ajio.com/medias/sys_master/root1/20260213/FisG/698ef752cbfa0d5608f685ad/-473Wx593H-443547519-navy-MODEL.jpg"
+  },
+  {
+    "id": 14,
+    "title": "DA MILANO",
+    "description": "Men Slim Belt with Auto-Buckle Closure",
+    "price": "3299",
+    "discount": "38",
+    "category": "Belts",
+    "image": "https://assets-jiocdn.ajio.com/medias/sys_master/root1/20260408/vEIp/69d65c3d9e784a25d5cb5eda/-473Wx593H-466802785-black-MODEL.jpg"
+  },
+  {
+    "id": 15,
+    "title": "UNITED COLORS OF BENETTON",
+    "description": "Men Leather Bi-Fold Wallet",
+    "price": "169",
+    "discount": "54",
+    "category": "Wallets",
+    "image": "https://assets-jiocdn.ajio.com/medias/sys_master/root1/20260127/AIG4/69789662cbfa0d56089e7700/-473Wx593H-702810981-black-MODEL10.jpg"
+  },
+  {
+    "id": 16,
+    "title": "NYRIKA",
+    "description": "Women Embroidered Straight Kurta Suit Set",
+    "price": "4999",
+    "discount": "69",
+    "category": "Kurta Suit Set",
+    "image": "https://assets-jiocdn.ajio.com/medias/sys_master/root1/20260723/2EUn/6a61f89da0359b385a9cb660/-473Wx593H-703739110-brown-MODEL.jpg"
+  },
+  {
+    "id": 17,
+    "title": "Bracelet",
+    "description": "Hades Classic Black Thick Bracelet",
+    "price": "980",
+    "discount": "18",
+    "category": "Bracelets",
+    "image": "https://salty.co.in/cdn/shop/files/02_a15ddc78-03a1-4b75-beb9-b4cbd23cc203.jpg?v=1773383311&width=1080"
+  },
+  {
+    "id": 18,
+    "title": "Bombay Shaving Company",
+    "description": "Bombay Shaving Company 11-in-1 All-in-One Trimmer for Men All in One | Beard Trimmer for Man | Hair Trimmer for Man | Body Trimmer for Man | Cordless, Type C, IPX6, 90 Min | Trimmer Men Beard",
+    "price": "4449",
+    "discount": "35",
+    "category": "Electronics",
+    "image": "https://m.media-amazon.com/images/I/71xnu2fLQFL._SX679_.jpg"
+  },
+  {
+    "id": 19,
+    "title": "boAt Rockerz",
+    "description": "boAt Rockerz 650 Pro, Touch/Swipe Controls, Dolby Audio, 80Hrs Battery, 2Mics ENx, Fast Charge, App Support, Dual Pair, Bluetooth Over Ear Headphones with Mic (Iris Black)",
+    "price": "8990",
+    "discount": "67",
+    "category": "Electronics",
+    "image": "https://m.media-amazon.com/images/I/41MoOqzVXuL._SY300_SX300_QL70_FMwebp_.jpg"
+  }
+]
